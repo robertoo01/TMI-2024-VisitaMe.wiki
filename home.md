@@ -1,5 +1,5 @@
 <img src="https://raw.githubusercontent.com/JSantosFdez/Visita-Me-Wiki-img/main/Logo%20-%20cuadrado.png" height="125px"/>
-
+<hr>
 <br>
 
 Bienvenid@s a la Wiki del proyecto **"Visita-Me"**. Para conocer más sobre este proyecto navega por las diferentes páginas a las que puedes acceder a través de la barra de navegación que se encuentra a la derecha **-->**.
