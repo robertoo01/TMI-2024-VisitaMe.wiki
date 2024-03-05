@@ -30,7 +30,7 @@ Teniendo estas ideas en mente se desarrollaron tres prototipos diferentes cada u
 | Prototipo 1 | Prototipo 2 | Prototipo 3 |
 |----------|----------|----------|
 | <img src="https://github.com/JSantosFdez/Visita-Me-Wiki-img/blob/Prototipo---logo/Imagen%20de%20WhatsApp%202024-03-05%20a%20las%2013.40.09_0ae1227a.jpg" height="250px" />    | <img src="https://raw.githubusercontent.com/JSantosFdez/Visita-Me-Wiki-img/Prototipo---logo/Imagen%20de%20WhatsApp%202024-03-05%20a%20las%2013.40.09_2c25f360.jpg" height="250px" />   | <img src="https://raw.githubusercontent.com/JSantosFdez/Visita-Me-Wiki-img/Prototipo---logo/Imagen%20de%20WhatsApp%202024-03-05%20a%20las%2013.40.09_08bc5136.jpg" height="250px" />   |
-| Row 2    | Cell 5   | Cell 6   |
+| En este primer elemento se optó por los siguientes elementos: <br> - Una **V** y una **M** que represente el nombre de la aplicación **V**isita-**M**e. <br> - Una serie de monumentos saliendo de la estructura formal del icono para dar la sensación de "romper lo tradicional y salir a la aventura".| Cell 5   | Cell 6   |
 
 
 
