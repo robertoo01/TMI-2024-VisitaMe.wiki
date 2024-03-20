@@ -96,3 +96,22 @@ Por ejemplo, si un usuario visita un monumento histórico, la aplicación puede 
 <br><br>
 
 # Arquitectura:
+
+A continuación, se muestra un diagrama a alto nivel de la arquitectura de la aplicación con las diferentes funcionalidades que deberían tener cada uno de sus componentes. 
+
+<br>
+
+<img src="https://github.com/JSantosFdez/Visita-Me-Wiki-img/blob/main/Captura%20de%20pantalla%202024-03-20%20180421.png" height="300px"/>
+
+<br>
+
+Este esquema a alto nivel detalla el siguiente comportamiento:
+1. El usuario **introduce la ubicación** a la aplicación ya sea compartiendo su ubicación o indicándolo textualmente.
+2. La aplicación **solicita lugares emblemáticos** que se encuentren cerca a la API de Google Maps.
+3. La API de Maps **devuelve un listado con los lugares de interés** a la aplicación.
+4. La aplicación **ofrece la lista de ubicaciones** al usuario.
+5. El usuario **fotografía los lugares de interés** y esas fotos son mandadas a la aplicación.
+6. La aplicación **manda las fotos del usuario** a la API de Google Vision.
+7. La API de Google Vision **retorna un JSON** con la información geográfica detectada a partir de esa fotografía.
+8. Tras verificar los lugares por parte de la aplicación **se envía a Maps** los lugares visitados.
+9. La API de Maps **devuelve el recorrido realizado** por el usuario.
