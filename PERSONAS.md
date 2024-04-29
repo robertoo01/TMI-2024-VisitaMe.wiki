@@ -1,3 +1,6 @@
+<img src="https://raw.githubusercontent.com/JSantosFdez/Visita-Me-Wiki-img/main/Logo%20-%20horizontal.png" height="100px"/>
+<hr>
+
 Se han delineado ciertos perfiles de usuario con el propósito de comprender de manera más profunda a nuestra base de clientes potenciales y definir con mayor precisión el enfoque que se aplicará a la aplicación. Con este fin, se han establecido tres perfiles distintos, considerando que nuestro proyecto siempre ha tenido como objetivo principal ofrecer un enfoque inclusivo y familiar. Dado que la aplicación debe ser accesible para cualquier individuo que disponga de un dispositivo móvil.
 
 # Lucía Martínez Sánchez:
