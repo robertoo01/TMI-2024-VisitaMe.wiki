@@ -117,4 +117,23 @@ A continuación se listan las diferentes canciones generadas y el motivo de por 
 |----------|----------|----------|
 | 1    | [Visita-Me theme V1](https://suno.com/song/229c0aa1-1ed3-419b-abef-ace5c2716483)   | Esta versión es **rechazada** porque no respeta el tempo de los versos y la musicalidad se pierde. Además, presenta errores de vocalización y contiene una errata en la letra diciendo "con un mapa en mano" en lugar de "sin un mapa en mano".   |
 | 2    | [Visita-Me theme V2](https://suno.com/song/1f56311c-d871-472c-b16a-4d9fef1e7d79)   | Esta versión es **rechazada** porque la pronunciación del nombre de la aplicación no corresponde con la fonética española. Además, contiene la misma errata que la versión anterior.   |
-| Row 3    | Cell 8   | Cell 9   |
+| 3    | [Visita-Me theme V3](https://suno.com/song/d20e6f57-5e3d-4734-aace-c36ca9e8e313)   | Cell 9   |
+| 4    | [Visita-Me theme V4](https://suno.com/song/a2cc138f-7efd-4291-b87e-6efc89a3157c)   | Cell 9   |
+| 5    | [Visita-Me theme V5](https://suno.com/song/98ea78bc-5ab1-4bdc-9758-c0f71c70fc38)   | Cell 9   |
+| 6    | [Visita-Me theme V6](https://suno.com/song/696d0402-3f7f-456e-9488-71d50e5336a0)   | Cell 9   |
+| 7    | [Visita-Me theme V7](https://suno.com/song/6d716de6-1162-4642-b3c0-d1e6e4761366)   | Cell 9   |
+| 8    | [Visita-Me theme V8](https://suno.com/song/88b48d84-6472-40b1-b9b5-31a8d915b725)   | Cell 9   |
+
+# 2. Generación del vídeo.
+Para la generación del vídeo, se ha decidido que siga un poco lo que se está diciendo en la canción. <br>
+## Guion:
+Primeramente, se decidió grabar las escenas a mano en diferentes lugares emblemáticos de ciudades españolas (Madrid, Mérida y Cáceres) por lo que se diseñó el siguiente boceto o guion de escenas marcando los diferentes movimientos y cambios de cámara.<br><br>
+<img src="https://github.com/JSantosFdez/Visita-Me-Wiki-img/blob/trailer/editado.jpg" height="500px"/><br><br>
+Se comenzaría mostrando lugares emblemáticos en un lugar céntrico de una ciudad reconocida como podría ser "Sol" en Madrid o el "Casco Antiguo" de Cáceres. Tras esto se vería a una persona dejando el móvil para alejarse y hacer como que se toma una foto con los amigos. Coincidiendo con el verso de _"Desde la plaza hasta el viejo café"_ se elige mostrar una plaza en la que con un giro de cámara enfoque una cafetería local y para el verso de _"Sin un mapa en mano y un clic en tu móvil"_ se planea mostrar a alguien tirando un mapa hacia atrás y sacando el móvil. Tras esto, el resto del tráiler intercala imágenes de las personas descubriendo nuevos lugares y tomándose más fotos. Al finalizar, se pretende emborronar la imagen e indicar a los usuarios dónde encontrar la aplicación con una "voz en _off_".
+<br><br>
+## Escenas:
+A causa de las condiciones climatológicas de los días planificados para la grabación de las escenas y por falta de tiempo para reorganizar a todas las personas que iban a participar, finalmente no pudieron ser rodadas las escenas comentadas previamente. No obstante, para no cancelar la idea de realizar un tráiler publicitario sobre nuestra aplicación y habiendo generado ya la canción, se decidió hacer uso de vídeos pregrabados libres de copyright obtenidos de las plataformas de [mixkit](https://mixkit.co/), [VIDEVO](https://www.videvo.net) y [pixabay](https://pixabay.com/es/).
+<br><br>
+## Edicción:
+Tras haber recopilado los clips para las diferentes escenas que pudiesen ser similares a lo planificado en el guion, se hizo uso de la herramienta de [Clipchamp](https://clipchamp.com/es/). En este se insertó el audio de la canción y se cortó justamente la parte que necesitábamos (1:30 de música vocal, y 0:05 de música instrumental para indicar dónde encontrar información sobre la aplicación refiriendo directamente a esta Wiki).
+Se fueron insertando a su vez las diferentes escenas descargadas de las plataformas que se comentan en la 
