@@ -117,12 +117,15 @@ A continuación se listan las diferentes canciones generadas y el motivo de por 
 |----------|----------|----------|
 | 1    | [Visita-Me theme V1](https://suno.com/song/229c0aa1-1ed3-419b-abef-ace5c2716483)   | Esta versión es **rechazada** porque no respeta el tempo de los versos y la musicalidad se pierde. Además, presenta errores de vocalización y contiene una errata en la letra diciendo "con un mapa en mano" en lugar de "sin un mapa en mano".   |
 | 2    | [Visita-Me theme V2](https://suno.com/song/1f56311c-d871-472c-b16a-4d9fef1e7d79)   | Esta versión es **rechazada** porque la pronunciación del nombre de la aplicación no corresponde con la fonética española. Además, contiene la misma errata que la versión anterior.   |
-| 3    | [Visita-Me theme V3](https://suno.com/song/d20e6f57-5e3d-4734-aace-c36ca9e8e313)   | Cell 9   |
-| 4    | [Visita-Me theme V4](https://suno.com/song/a2cc138f-7efd-4291-b87e-6efc89a3157c)   | Cell 9   |
-| 5    | [Visita-Me theme V5](https://suno.com/song/98ea78bc-5ab1-4bdc-9758-c0f71c70fc38)   | Cell 9   |
-| 6    | [Visita-Me theme V6](https://suno.com/song/696d0402-3f7f-456e-9488-71d50e5336a0)   | Cell 9   |
-| 7    | [Visita-Me theme V7](https://suno.com/song/6d716de6-1162-4642-b3c0-d1e6e4761366)   | Cell 9   |
-| 8    | [Visita-Me theme V8](https://suno.com/song/88b48d84-6472-40b1-b9b5-31a8d915b725)   | Cell 9   |
+| 3    | [Visita-Me theme V3](https://suno.com/song/d20e6f57-5e3d-4734-aace-c36ca9e8e313)   | Esta versión es _aceptada_ al principio pero finalmente es **rechazada** debido a que creemos que la canción no casa con la energía que queremos transmitir.   |
+| 4    | [Visita-Me theme V4](https://suno.com/song/a2cc138f-7efd-4291-b87e-6efc89a3157c)   | Esta versión es **rechazada** porque la pronunciación del nombre de la aplicación no corresponde con la fonética española. Además, no presenta una energía de estribillo claro y queda la canción a medias impidiendo poder ser editada de una forma sencilla para tomar sólo la parte que nos interesa.   |
+| 5    | [Visita-Me theme V5](https://suno.com/song/98ea78bc-5ab1-4bdc-9758-c0f71c70fc38)   | Esta versión es **rechazada** porque la pronunciación del nombre de la aplicación no corresponde con la fonética española. Además, modifica la musicalidad de la letra pasada haciendo que los versos no cuadren con las estrofas definidas.   |
+| 6    | [Visita-Me theme V6](https://suno.com/song/696d0402-3f7f-456e-9488-71d50e5336a0)   | Esta versión es **rechazada** porque se cree que tiene un ritmo que no cuadra con la energía que se pretende conseguir. Se siente que es más una canción rock de algún grupo indie que una canción de un trailer. Además, presenta errores de pronunciación correctamente de las palabras solapando unas con otras.   |
+| 7    | [Visita-Me theme V7](https://suno.com/song/6d716de6-1162-4642-b3c0-d1e6e4761366)   | Esta versión es **aceptada** porque tiene un ritmo energético que creemos que refleja la energía necesaria para salir a explorar. A pesar de presentar algunos problemas de pronunciación, solapando algunas palabras se cree válida y además aporta una parte instrumental que nos puede beneficiar en la creación del trailer.   |
+| 8    | [Visita-Me theme V8](https://suno.com/song/88b48d84-6472-40b1-b9b5-31a8d915b725)   | Esta versión es **rechazada** porque se siente que el ritmo no refleja la visión que se desea transmitir. Se cree demasiado lenta y no llega a finalizar la letra pasada.   |
+<br>
+
+Como se puede ver se eligió la **7ª versión** teniendo en cuenta que esta deberá ser editada posteriormente para conseguir sólo la parte útil y eliminar la parte vocal que aparece tras la parte instrumental del mínuto 1:30.<br><br>
 
 # 2. Generación del vídeo.
 Para la generación del vídeo, se ha decidido que siga un poco lo que se está diciendo en la canción. <br>
@@ -135,5 +138,5 @@ Se comenzaría mostrando lugares emblemáticos en un lugar céntrico de una ciud
 A causa de las condiciones climatológicas de los días planificados para la grabación de las escenas y por falta de tiempo para reorganizar a todas las personas que iban a participar, finalmente no pudieron ser rodadas las escenas comentadas previamente. No obstante, para no cancelar la idea de realizar un tráiler publicitario sobre nuestra aplicación y habiendo generado ya la canción, se decidió hacer uso de vídeos pregrabados libres de copyright obtenidos de las plataformas de [mixkit](https://mixkit.co/), [VIDEVO](https://www.videvo.net) y [pixabay](https://pixabay.com/es/).
 <br><br>
 ## Edicción:
-Tras haber recopilado los clips para las diferentes escenas que pudiesen ser similares a lo planificado en el guion, se hizo uso de la herramienta de [Clipchamp](https://clipchamp.com/es/). En este se insertó el audio de la canción y se cortó justamente la parte que necesitábamos (1:30 de música vocal, y 0:05 de música instrumental para indicar dónde encontrar información sobre la aplicación refiriendo directamente a esta Wiki).
-Se fueron insertando a su vez las diferentes escenas descargadas de las plataformas que se comentan en la 
+Tras haber recopilado los clips para las diferentes escenas que pudiesen ser similares a lo planificado en el guion, se hizo uso de la herramienta de [Clipchamp](https://clipchamp.com/es/). En este se insertó el audio de la canción y se cortó justamente la parte que necesitábamos (1:30 de música vocal, y 0:05 de música instrumental para indicar dónde encontrar información sobre la aplicación refiriendo directamente a esta Wiki).<br><br>
+Se fueron insertando a su vez las diferentes escenas descargadas de las plataformas que se comentan en el apartado anterior. Estas escenas se fueron recortando para que no se hiciesen aburridas y saltase entre ellas con frecuencia dejando unicamente los momentos relevantes que tuviesen relación con la letra en cada momento.
