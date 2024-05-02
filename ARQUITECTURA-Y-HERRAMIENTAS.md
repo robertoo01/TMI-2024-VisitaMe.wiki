@@ -95,18 +95,32 @@ Por ejemplo, si un usuario visita un monumento histórico, la aplicación puede 
 
 <br><br>
 
+## [ffmpeg.wasm](https://ffmpegwasm.netlify.app/docs/overview):
+
+<br>
+
+<img src="https://raw.githubusercontent.com/ffmpegwasm/ffmpeg.wasm/main/apps/website/static/img/logo192.png" height="80px"/>
+
+<br>
+
+Esta API ofrece la posibilidad de la generación de un vídeo de fotografías. Esta permite la posibilidad de mostrar dicho video creado a partir de las fotos directamente en el navegador cuando se incluya en los diferentes proyectos de servicio web.
+<br><br>
+Se hará uso de ella para que, una vez el usuario haya finalizado todo el recorrido, pueda recibir un vídeo recopilatorio de las diferentes fotos que ha tomado. Estas fotos serán seleccionadas por el propio usuario.
+
+
+<br><br>
 # Arquitectura:
 
 A continuación, se muestra un diagrama a alto nivel de la arquitectura de la aplicación con las diferentes funcionalidades que deberían tener cada uno de sus componentes. 
 
 <br>
 
-<img src="https://github.com/JSantosFdez/Visita-Me-Wiki-img/blob/main/Captura%20de%20pantalla%202024-03-20%20180421.png" height="300px"/>
+<img src="https://github.com/JSantosFdez/Visita-Me-Wiki-img/blob/arquitectura/Introduce%20la%20ubicaci%C3%B3n.png" height="300px"/>
 
 <br>
 
 Este esquema a alto nivel detalla el siguiente comportamiento:
-1. El usuario **introduce la ubicación** a la aplicación ya sea compartiendo su ubicación o indicándolo textualmente.
+1. El usuario **introduce la ubicación** a la aplicación, ya sea compartiendo su ubicación o indicándolo textualmente.
 2. La aplicación **solicita lugares emblemáticos** que se encuentren cerca a la API de Google Maps.
 3. La API de Maps **devuelve un listado con los lugares de interés** a la aplicación.
 4. La aplicación **ofrece la lista de ubicaciones** al usuario.
@@ -115,3 +129,5 @@ Este esquema a alto nivel detalla el siguiente comportamiento:
 7. La API de Google Vision **retorna un JSON** con la información geográfica detectada a partir de esa fotografía.
 8. Tras verificar los lugares por parte de la aplicación **se envía a Maps** los lugares visitados.
 9. La API de Maps **devuelve el recorrido realizado** por el usuario.
+10. El usuario elige las fotos que quiere incluir en el vídeo recopilatorio.
+11. La herramienta de ffmpeg.wasm **devuelve el vídeo** con las imágenes seleccionadas.
