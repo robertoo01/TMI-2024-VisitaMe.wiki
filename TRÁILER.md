@@ -153,3 +153,12 @@ Teniendo en cuenta que no todas las personas presentan las mismas capacidades y 
 Una vez finalizada la edición, se exportó todo el vídeo en un formato .mp4 y se subió a YouTube. Además, como ya se ha comentado previamente, este tráiler podrá ser utilizado para dar difusión de la aplicación en mercados de aplicaciones, redes sociales o incluso televisón. Se puede visionar el tráiler haciendo [clic en este enlace](https://www.youtube.com/watch?v=HS-pkSD8ooU).
 <br>
 <img src="https://github.com/JSantosFdez/Visita-Me-Wiki-img/blob/trailer/Captura%20de%20pantalla%202024-05-01%20121035.png" width="500px"/>
+
+# EXTRA: VERSIÓN 2.
+A fecha de 4 de mayo de 2025, a dos días de la entrega final del proyecto, se aprovechó que uno de los integrantes del grupo se encontraba por una de las zonas turísticas de Extremadura coincidiendo con la festividad de la Feria Nacional del Queso en la localidad de Trujillo y se grabaron algunos clips que se podrían utilizar en la creación del tráiler. <br>
+<img src="https://github.com/JSantosFdez/Visita-Me-Wiki-img/blob/trailer/Captura%20de%20pantalla%202024-05-04%20204631.png" width="500px"/><br><br>
+Los vídeos grabados se pueden encontrar recopilados en la siguiente [carpeta de Google Drive](https://drive.google.com/drive/folders/13CGPvK7ZC12MzcaTJFYIB9auiVxbABAG?usp=sharing). Como se pueden observar algunos vídeos están en horizontal y otros en vertical, esto es debido a la gran aglomeración de personas que se encontraban en el lugar en ese momento lo cual dificultaba la grabación de los vídeos en la orientación y apertura correctos.<br><br>
+Finalmente, esta nueva versión del tráiler se puede encontrar en el siguiente [enlace](https://www.youtube.com/watch?v=9LRBfUjf1_c).<br>
+<img src="https://github.com/JSantosFdez/Visita-Me-Wiki-img/blob/trailer/Captura%20de%20pantalla%202024-05-04%20205200.png" width="500px"/><br><br>
+
+_Agradecimientos especiales a Verónica Santos, Isidro Santos y María del Carmen Fernández por prestarse a participar en la grabación de los clips._
