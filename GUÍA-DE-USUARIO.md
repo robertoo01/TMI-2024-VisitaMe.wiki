@@ -13,7 +13,7 @@ En este apartado se va a detallar una guía de las diferentes pantallas para com
 1. Botón para que la ubicación se obtenga automáticamente mediante el uso del GPS del navegador.
 2. Botón para introducir la ubicación de forma manual. Despliega el cuadro de texto para introducir la ubicación.
 <br><br><br>
-# Selección de ubicación manual<br>
+## Selección de ubicación manual<br>
 <img src="https://github.com/JSantosFdez/Visita-Me-Wiki-img/blob/guiausuario/Captura%20de%20pantalla%202024-05-06%20234837.png" height="450px" /><br>
 1. Cuadro de texto en el que introducir la ubicación.
 2. Autocompletado a partir de las palabras introducidas por el usuario.
